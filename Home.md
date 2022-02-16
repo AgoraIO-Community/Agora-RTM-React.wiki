@@ -35,7 +35,7 @@ const App = () => {
 ``` 
 
 ## Example
-A chat example using the wrapper can be found [here](https://github.com/AgoraIO-Community/agora-rtm-react/wiki/Example).
+A chat example using the wrapper can be found [here](https://github.com/AgoraIO-Community/Agora-RTM-React/tree/main/example).
 
 ## Reference 
 You can view the methods in the wrapper [here](https://github.com/AgoraIO-Community/agora-rtm-react/wiki/API).
